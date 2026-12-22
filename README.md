@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 ## :heartpulse: My Favs :satisfied:
 
-> __Code is the best source to learn concepts. – Kiarash Soleimanzadeh__ 
+> __The best way to understand concepts is through code. – Kiarash Soleimanzadeh__ 
 
 > Measuring programming progress by lines of code is like measuring aircraft building progress by weight. – Bill Gates
 
